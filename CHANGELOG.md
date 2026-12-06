@@ -6,6 +6,21 @@ All notable changes to this project are recorded here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and versions
 advance in `0.0.1` steps in lockstep with the jspassgen suite.
 
+## [0.0.25] - Unreleased
+
+### Changed
+
+- Development tools: eslint moves from 10.15.0 to 10.16.0 and
+  fast-check from 4.10.2 to 4.11.0.
+
+### Security
+
+- An npm override moves cross-spawn, reached at run time through
+  jspassgen's clipboard support (clipboardy, execa), from 7.0.6 to
+  7.1.2, past GHSA-ghv9-86vm-4v8m, GHSA-m6qr-m48x-3xhh and
+  GHSA-w3gc-668g-rf8f. The glob and minimatch override floors rise to
+  14.0.6 and 11.0.9, matching jspassgen.
+
 ## [0.0.24] - 2026-11-21
 
 ### Added
