@@ -11,8 +11,8 @@ advance in `0.0.1` steps in lockstep with the jspassgen suite.
 ### Changed
 
 - Development tools: eslint moves from 10.15.0 to 10.16.0,
-  fast-check from 4.10.2 to 4.11.0 and eslint-plugin-sonarjs from
-  4.2.2 to 4.2.3. The sonarjs update brings in one new development
+  fast-check from 4.10.2 to 4.11.0, globals from 17.14.0 to 17.15.0
+  and eslint-plugin-sonarjs from 4.2.2 to 4.2.3. The sonarjs update brings in one new development
   package, aria-query 5.3.2, approved by the maintainer and recorded in
   `docs/DEPENDENCIES.md`.
 - Workflow actions, each still pinned by commit SHA:
