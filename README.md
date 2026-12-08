@@ -242,7 +242,7 @@ secret="$(jspassgen generate)"
 ## Development
 
 ```bash
-mise install   # Node.js 24 (mise.toml)
+mise install   # Node.js 24.23.0 (mise.toml)
 make check     # npm ci, eslint, prettier, the tests at 100% coverage
 make audit     # npm audit over every locked dependency
 make demo      # re-render .github/demo.gif with vhs
