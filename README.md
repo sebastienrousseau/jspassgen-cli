@@ -20,7 +20,7 @@
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/sebastienrousseau/jspassgen-cli/main/.github/demo.gif" alt="The jspassgen bin from a checkout: it prints its version, generates a strong password of four 16-character chunks, then one of three 12-character chunks separated by dots" width="100%" />
+  <img src="https://cloudcdn.pro/jspassgen-cli/v1/images/demo.gif" alt="The jspassgen bin from a checkout: it prints its version, generates a strong password of four 16-character chunks, then one of three 12-character chunks separated by dots" width="100%" />
 </p>
 
 ---
