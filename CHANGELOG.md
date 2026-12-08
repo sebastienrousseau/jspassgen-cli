@@ -27,6 +27,9 @@ advance in `0.0.1` steps in lockstep with the jspassgen suite.
   7.1.2, past GHSA-ghv9-86vm-4v8m, GHSA-m6qr-m48x-3xhh and
   GHSA-w3gc-668g-rf8f. The glob and minimatch override floors rise to
   14.0.6 and 11.0.9, matching jspassgen.
+- The minimatch override floor rises to 11.0.10, moving the development
+  tools (c8, eslint, eslint-plugin-sonarjs, mocha) off 11.0.9 and past
+  GHSA-3924-r96c-gp9w, as jspassgen 0.0.25 does.
 
 ## [0.0.24] - 2026-11-21
 
