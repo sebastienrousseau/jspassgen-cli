@@ -6,6 +6,38 @@ All notable changes to this project are recorded here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and versions
 advance in `0.0.1` steps in lockstep with the jspassgen suite.
 
+## [0.0.25] - Unreleased
+
+### Changed
+
+- Requires `@sebastienrousseau/jspassgen` 0.0.25, pinned exactly, the
+  suite's fourth lockstep release.
+- Development tools: eslint moves from 10.15.0 to 10.16.0,
+  fast-check from 4.10.2 to 4.11.0, globals from 17.14.0 to 17.15.0
+  and eslint-plugin-sonarjs from 4.2.2 to 4.2.3. The sonarjs update brings in one new development
+  package, aria-query 5.3.2, approved by the maintainer and recorded in
+  `docs/DEPENDENCIES.md`.
+- Workflow actions, each still pinned by commit SHA:
+  `actions/setup-node` moves from 7.1.0 to 7.2.0,
+  `github/codeql-action` from 4.39.3 to 4.39.5 and
+  `ossf/scorecard-action` from 2.5.0 to 2.6.0.
+
+### Fixed
+
+- The README demo (`.github/demo.gif`) is re-rendered with `make demo`;
+  it showed `--version` printing 0.0.22, and now prints 0.0.25.
+
+### Security
+
+- An npm override moves cross-spawn, reached at run time through
+  jspassgen's clipboard support (clipboardy, execa), from 7.0.6 to
+  7.1.2, past GHSA-ghv9-86vm-4v8m, GHSA-m6qr-m48x-3xhh and
+  GHSA-w3gc-668g-rf8f. The glob and minimatch override floors rise to
+  14.0.6 and 11.0.9, matching jspassgen.
+- The minimatch override floor rises to 11.0.10, moving the development
+  tools (c8, eslint, eslint-plugin-sonarjs, mocha) off 11.0.9 and past
+  GHSA-3924-r96c-gp9w, as jspassgen 0.0.25 does.
+
 ## [0.0.24] - 2026-11-21
 
 ### Added

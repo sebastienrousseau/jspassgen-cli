@@ -1,6 +1,6 @@
 {
   "name": "@sebastienrousseau/jspassgen-cli",
-  "version": "0.0.24",
+  "version": "0.0.25",
   "description": "Command-line password generator built on @sebastienrousseau/jspassgen: strong passwords from the platform CSPRNG, made on your machine.",
   "keywords": [
     "cli",
@@ -50,14 +50,14 @@
     "test": "c8 mocha"
   },
   "dependencies": {
-    "@sebastienrousseau/jspassgen": "0.0.24",
+    "@sebastienrousseau/jspassgen": "0.0.25",
     "commander": "^15.1.0"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
     "c8": "^12.0.0",
     "eslint": "^10.15.0",
-    "eslint-plugin-sonarjs": "^4.2.2",
+    "eslint-plugin-sonarjs": "^4.2.3",
     "fast-check": "^4.10.2",
     "globals": "^17.14.0",
     "mocha": "^12.0.3",
@@ -86,7 +86,8 @@
     "statements": 100
   },
   "overrides": {
-    "glob": "^14.0.2",
-    "minimatch": "^11.0.1"
+    "cross-spawn": "^7.1.2",
+    "glob": "^14.0.6",
+    "minimatch": "^11.0.10"
   }
 }
