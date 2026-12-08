@@ -15,6 +15,10 @@ advance in `0.0.1` steps in lockstep with the jspassgen suite.
   4.2.2 to 4.2.3. The sonarjs update brings in one new development
   package, aria-query 5.3.2, approved by the maintainer and recorded in
   `docs/DEPENDENCIES.md`.
+- Workflow actions, each still pinned by commit SHA:
+  `actions/setup-node` moves from 7.1.0 to 7.2.0,
+  `github/codeql-action` from 4.39.3 to 4.39.5 and
+  `ossf/scorecard-action` from 2.5.0 to 2.6.0.
 
 ### Security
 
