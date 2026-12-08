@@ -6,6 +6,16 @@ All notable changes to this project are recorded here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and versions
 advance in `0.0.1` steps in lockstep with the jspassgen suite.
 
+## [0.0.26] - Unreleased
+
+### Changed
+
+- The version moves to 0.0.26, the jspassgen suite's fifth lockstep
+  version. `@sebastienrousseau/jspassgen` stays pinned to exactly
+  0.0.25, the latest published core, until the core releases 0.0.26.
+- The README demo (`.github/demo.gif`) is re-rendered with `make demo`,
+  so `--version` prints 0.0.26.
+
 ## [0.0.25] - 2026-12-08
 
 ### Changed
