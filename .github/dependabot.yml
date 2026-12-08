@@ -1,8 +1,9 @@
 # SPDX-License-Identifier: Apache-2.0 OR MIT
 #
 # Weekly updates of the locked npm dependencies (package-lock.json) and the
-# pinned workflow actions. Dependabot PRs target the active
-# feat/v<next-version> branch, never main (AGENTS.md).
+# pinned workflow actions. Dependabot opens its pull requests against
+# main; each update is folded into the active feat/v<next-version>
+# branch as a commit, never merged into main (AGENTS.md).
 version: 2
 updates:
   - package-ecosystem: "npm"
