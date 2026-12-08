@@ -22,6 +22,11 @@ advance in `0.0.1` steps in lockstep with the jspassgen suite.
   `github/codeql-action` from 4.39.3 to 4.39.5 and
   `ossf/scorecard-action` from 2.5.0 to 2.6.0.
 
+### Fixed
+
+- The README demo (`.github/demo.gif`) is re-rendered with `make demo`;
+  it showed `--version` printing 0.0.22, and now prints 0.0.25.
+
 ### Security
 
 - An npm override moves cross-spawn, reached at run time through
