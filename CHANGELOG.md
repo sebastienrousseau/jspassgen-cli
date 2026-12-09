@@ -6,7 +6,7 @@ All notable changes to this project are recorded here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and versions
 advance in `0.0.1` steps in lockstep with the jspassgen suite.
 
-## [0.0.26] - Unreleased
+## [0.0.26] - 2026-12-10
 
 ### Added
 
@@ -21,8 +21,9 @@ advance in `0.0.1` steps in lockstep with the jspassgen suite.
   `.github/dependabot.yml`), the minimum release age applied to every
   dependency. Security updates are not delayed.
 - The version moves to 0.0.26, the jspassgen suite's fifth lockstep
-  version. `@sebastienrousseau/jspassgen` stays pinned to exactly
-  0.0.25, the latest published core, until the core releases 0.0.26.
+  version. `SECURITY.md` and `SUPPORT.md` name it the latest release,
+  with 0.0.25 superseded, and the README's suite paragraph says every
+  member ships at 0.0.26.
 - The README demo (`.github/demo.gif`) is re-rendered with `make demo`,
   so `--version` prints 0.0.26.
 - The development toolchain in `mise.toml` is pinned to Node.js 24.23.0

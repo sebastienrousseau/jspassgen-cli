@@ -10,12 +10,13 @@
 
 ## Supported versions
 
-The latest release, `0.0.25`, and `main` are supported; older `0.0.x`
+The latest release, `0.0.26`, and `main` are supported; older `0.0.x`
 versions are not. The CLI follows the jspassgen suite's version.
 
 | Version  | Status         | Supported |
 | :------- | :------------- | :-------- |
-| `0.0.25` | Latest release | Yes       |
+| `0.0.26` | Latest release | Yes       |
+| `0.0.25` | Superseded     | No        |
 | `0.0.24` | Superseded     | No        |
 | `0.0.23` | Superseded     | No        |
 | `0.0.22` | Superseded     | No        |
