@@ -266,6 +266,9 @@ to standard output only. A test fails if `bin/` or `src/` imports a
 network module. Dependencies are audited with `npm audit` in CI, and
 advisories are constrained in `package.json` `overrides`.
 
+The project holds the
+[OpenSSF Best Practices passing badge](https://www.bestpractices.dev/projects/17849).
+
 Report vulnerabilities according to [`SECURITY.md`](SECURITY.md).
 
 ---
