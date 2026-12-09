@@ -16,6 +16,10 @@ advance in `0.0.1` steps in lockstep with the jspassgen suite.
 
 ### Changed
 
+- Dependabot waits 7 days after a release before it proposes an update
+  (`cooldown` `default-days: 7` on every ecosystem in
+  `.github/dependabot.yml`), the minimum release age applied to every
+  dependency. Security updates are not delayed.
 - The version moves to 0.0.26, the jspassgen suite's fifth lockstep
   version. `@sebastienrousseau/jspassgen` stays pinned to exactly
   0.0.25, the latest published core, until the core releases 0.0.26.
