@@ -1,7 +1,7 @@
 <!-- SPDX-License-Identifier: Apache-2.0 OR MIT -->
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/sebastienrousseau/jspassgen/main/.github/assets/logo.svg" alt="jspassgen logo" width="128" />
+  <img src="https://cloudcdn.pro/jspassgen/v1/logos/jspassgen.svg" alt="jspassgen logo" width="128" />
 </p>
 
 <h1 align="center">jspassgen-cli</h1>
@@ -20,7 +20,7 @@
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/sebastienrousseau/jspassgen-cli/main/.github/demo.gif" alt="The jspassgen bin from a checkout: it prints its version, generates a strong password of four 16-character chunks, then one of three 12-character chunks separated by dots" width="100%" />
+  <img src="https://cloudcdn.pro/jspassgen-cli/v1/images/demo-0.0.26.gif" alt="The jspassgen bin from a checkout: it prints its version, generates a strong password of four 16-character chunks, then one of three 12-character chunks separated by dots" width="100%" />
 </p>
 
 ---
@@ -143,7 +143,7 @@ conformance kit as its generators land.
 | [`jspassgen-sdk-cpp`](https://github.com/sebastienrousseau/jspassgen-sdk-cpp)       | Native C++17 port on the OS CSPRNG                                                                    | C++ programs                                    |
 | [`jspassgen.github.io`](https://github.com/sebastienrousseau/jspassgen.github.io)   | Source of [jspassgen.com](https://jspassgen.com)                                                      | Evaluating the suite                            |
 
-Every member ships at 0.0.25, the suite's fourth lockstep release: the
+Every member ships at 0.0.26, the suite's fifth lockstep release: the
 core, CLI, MCP and LSP servers on npm, the Python, Rust, Java and .NET
 SDKs on PyPI, crates.io, Maven Central and NuGet, and the C++ SDK and
 the site as GitHub releases. The table gives each member's purpose, and
@@ -242,7 +242,7 @@ secret="$(jspassgen generate)"
 ## Development
 
 ```bash
-mise install   # Node.js 24 (mise.toml)
+mise install   # Node.js 24.23.0 (mise.toml)
 make check     # npm ci, eslint, prettier, the tests at 100% coverage
 make audit     # npm audit over every locked dependency
 make demo      # re-render .github/demo.gif with vhs
@@ -265,6 +265,9 @@ network call, sends no telemetry and writes no file: the password goes
 to standard output only. A test fails if `bin/` or `src/` imports a
 network module. Dependencies are audited with `npm audit` in CI, and
 advisories are constrained in `package.json` `overrides`.
+
+The project holds the
+[OpenSSF Best Practices passing badge](https://www.bestpractices.dev/projects/17849).
 
 Report vulnerabilities according to [`SECURITY.md`](SECURITY.md).
 

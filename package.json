@@ -1,6 +1,6 @@
 {
   "name": "@sebastienrousseau/jspassgen-cli",
-  "version": "0.0.25",
+  "version": "0.0.26",
   "description": "Command-line password generator built on @sebastienrousseau/jspassgen: strong passwords from the platform CSPRNG, made on your machine.",
   "keywords": [
     "cli",
