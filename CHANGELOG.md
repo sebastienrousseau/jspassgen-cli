@@ -6,6 +6,25 @@ All notable changes to this project are recorded here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and versions
 advance in `0.0.1` steps in lockstep with the jspassgen suite.
 
+## [0.0.28] - 2026-12-31
+
+### Added
+
+- A manual page, `man jspassgen`, which npm installs with the package.
+  A test compares its options and commands with `--help`, and its version
+  with `package.json`; `make man` installs the package into an empty
+  folder and fails if the page is missing or has a formatting warning.
+
+### Changed
+
+- fast-check moves to 5.0.1 and globals to 17.15.1 (development tools).
+
+### Security
+
+- The minimatch override floor rises to 11.0.31, which fixes
+  GHSA-p9q2-3w37-w9wr, GHSA-49wm-jrhm-7jr8, GHSA-2mvf-44v5-7m6v,
+  GHSA-69rp-mmxg-f33g and GHSA-x3pc-7mcg-p4r2 in the development tools.
+
 ## [0.0.27] - 2026-12-13
 
 ### Changed

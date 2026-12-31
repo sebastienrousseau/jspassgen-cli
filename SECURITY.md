@@ -4,13 +4,14 @@
 
 ## Supported versions
 
-The latest release is `0.0.27`, the jspassgen suite's sixth lockstep
+The latest release is `0.0.28`, the jspassgen suite's seventh lockstep
 version. While pre-`1.0`, the latest released `0.0.x` receives security
 fixes; older `0.0.x` versions do not.
 
 | Version  | Status         | Receives security fixes? |
 | :------- | :------------- | :----------------------- |
-| `0.0.27` | Latest release | Yes                      |
+| `0.0.28` | Latest release | Yes                      |
+| `0.0.27` | Superseded     | No                       |
 | `0.0.26` | Superseded     | No                       |
 | `0.0.25` | Superseded     | No                       |
 | `0.0.24` | Superseded     | No                       |

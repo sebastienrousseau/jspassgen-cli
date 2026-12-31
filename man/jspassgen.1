@@ -1,0 +1,116 @@
+.\" SPDX-License-Identifier: Apache-2.0 OR MIT
+.\"
+.\" Written by hand. test/man.test.js compares the options and commands
+.\" here with what --help prints, and the version with package.json.
+.TH JSPASSGEN 1 2026-12-31 "jspassgen-cli 0.0.28" "User Commands"
+.SH NAME
+jspassgen \- generate a strong password on this machine
+.SH SYNOPSIS
+.B jspassgen
+.RI [ options ]
+.br
+.B jspassgen generate
+.RB [ \-l
+.IR n ]
+.RB [ \-i
+.IR n ]
+.RB [ \-s
+.IR text ]
+.br
+.B jspassgen help
+.RI [ command ]
+.SH DESCRIPTION
+.B jspassgen
+prints strong passwords to the standard output.
+A password is a number of chunks of random base64 characters
+(A to Z, a to z, 0 to 9, + and /), with a separator between the chunks.
+By default it has four chunks of 16 characters, joined by hyphens.
+.PP
+The random numbers come from the cryptographic generator of Node.js.
+The program makes no network call, reads no configuration file and writes no
+file.
+.PP
+Without a command,
+.B jspassgen
+prints its help to the standard error and ends with status 1.
+.SH OPTIONS
+.TP
+.BR \-V ", " \-\-version
+Print the version and end.
+.TP
+.BR \-h ", " \-\-help
+Print a short help text and end.
+.SH COMMANDS
+.SS generate
+Print one password and a newline.
+.TP
+.BR \-l ", " \-\-length " \fIn\fR"
+The number of characters in each chunk, from 1 to 1024.
+The default is 16.
+.TP
+.BR \-i ", " \-\-iteration " \fIn\fR"
+The number of chunks, at least 1.
+The default is 4.
+.TP
+.BR \-s ", " \-\-separator " \fItext\fR"
+The text between two chunks.
+The default is a hyphen.
+.TP
+.BR \-h ", " \-\-help
+Print the help text of this command and end.
+.SS help
+Print the help text of the program, or of the command that is named after it.
+.SH EXIT STATUS
+.TP
+.B 0
+The password, the help or the version was printed.
+.TP
+.B 1
+An option, a value or a command was not valid, or no command was given.
+A message on the standard error says what was wrong.
+.SH EXAMPLES
+A password of four chunks of 16 characters:
+.PP
+.RS 4
+.EX
+jspassgen generate
+.EE
+.RE
+.PP
+One chunk of 32 characters:
+.PP
+.RS 4
+.EX
+jspassgen generate \-\-length 32 \-\-iteration 1
+.EE
+.RE
+.PP
+Three chunks of 12 characters, with dots between them:
+.PP
+.RS 4
+.EX
+jspassgen generate \-l 12 \-i 3 \-s .
+.EE
+.RE
+.PP
+Keep a password in a shell variable, without showing it:
+.PP
+.RS 4
+.EX
+secret="$(jspassgen generate)"
+.EE
+.RE
+.SH REPORTING BUGS
+Report bugs at
+.IR https://github.com/sebastienrousseau/jspassgen\-cli/issues .
+.PP
+Report a security problem as SECURITY.md in the same repository says, not in a
+public issue.
+.SH SEE ALSO
+.BR jspassgen\-lsp (1),
+.BR jspassgen\-mcp (1)
+.PP
+The npm package @sebastienrousseau/jspassgen also installs a program with the
+name
+.BR jspassgen .
+Install only one of the two globally.

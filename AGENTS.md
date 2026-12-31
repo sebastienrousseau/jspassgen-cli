@@ -26,7 +26,8 @@ as well, and the workspace rules in `~/Code/AGENTS.md`.
 - **Version.** `0.0.x`, moving by exactly `0.0.1`, in lockstep with the
   jspassgen suite; never propose a jump. The version lives in
   `package.json` and is restated in `package-lock.json`, `CITATION.cff`,
-  `CHANGELOG.md`, `SECURITY.md` and `SUPPORT.md`. Work for the next
+  `CHANGELOG.md`, `SECURITY.md`, `SUPPORT.md` and the heading of
+  `man/jspassgen.1`. Work for the next
   version happens on `feat/v<next-version>`; every other branch,
   Dependabot's included, reaches that branch as commits, never `main`.
   `private: true` was removed for the first release, 0.0.22.
@@ -34,6 +35,9 @@ as well, and the workspace rules in `~/Code/AGENTS.md`.
   complexity 15, 60 lines per function, 500 lines per file), prettier,
   and the tests at 100% line, branch, function and statement coverage.
   No blanket suppressions.
+- **The manual page.** `man/jspassgen.1` is written by hand; a new or
+  changed option goes into it in the same commit, or `test/man.test.js`
+  fails.
 - **Commits.** Conventional, signed off (`git commit -s`), SSH-signed,
   with an `Assisted-by:` trailer for agent work. Never rewrite pushed
   history; never merge into `main` without the maintainer.
@@ -43,6 +47,7 @@ as well, and the workspace rules in `~/Code/AGENTS.md`.
 ```sh
 make check   # npm ci, lint, format check, tests with coverage
 make audit   # npm audit
+make man     # the manual page: installs with npm, shows without a warning
 ```
 
 ## Leave alone
