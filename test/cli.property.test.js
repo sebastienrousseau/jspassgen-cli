@@ -10,7 +10,7 @@
 
 import assert from "node:assert/strict";
 import { InvalidArgumentError } from "commander";
-import fc from "fast-check";
+import * as fc from "fast-check";
 import { buildProgram, parseInteger } from "../src/cli.js";
 
 const BASE64 = /^[A-Za-z0-9+/]+$/;

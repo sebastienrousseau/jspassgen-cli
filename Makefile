@@ -6,7 +6,7 @@
 
 NPM ?= npm
 
-.PHONY: check install lint format format-check test audit demo clean
+.PHONY: check install lint format format-check test audit man demo clean
 
 check: install lint format-check test
 
@@ -28,6 +28,11 @@ test:
 # npm audit over every locked dependency, development tools included.
 audit:
 	$(NPM) audit --audit-level=low
+
+# Install the packed package into an empty folder and show its manual
+# page; it needs the npm registry and man-db.
+man:
+	./scripts/man-check.sh
 
 # Render .github/demo.gif with vhs from the checkout; no network.
 demo:
